@@ -5,3 +5,5 @@ fake_news_detection.egg-info/SOURCES.txt
 fake_news_detection.egg-info/dependency_links.txt
 fake_news_detection.egg-info/requires.txt
 fake_news_detection.egg-info/top_level.txt
+src/config/__init__.py
+src/config/setting.py
