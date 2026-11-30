@@ -17,6 +17,7 @@ Requires-Dist: protobuf
 Requires-Dist: matplotlib>=3.7
 Requires-Dist: seaborn>=0.13
 Requires-Dist: tqdm
+Requires-Dist: pydantic-settings>=2.15.0
 Provides-Extra: notebook
 Requires-Dist: jupyter; extra == "notebook"
 Requires-Dist: ipykernel; extra == "notebook"

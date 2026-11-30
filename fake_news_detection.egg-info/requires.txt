@@ -11,6 +11,7 @@ protobuf
 matplotlib>=3.7
 seaborn>=0.13
 tqdm
+pydantic-settings>=2.15.0
 
 [demo]
 streamlit>=1.30
